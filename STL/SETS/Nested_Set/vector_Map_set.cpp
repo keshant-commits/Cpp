@@ -37,7 +37,7 @@ int main(){
         cout<<"Full Name = "<<full_name.first<<" "<<full_name.second <<endl;
         cout<<"Size = "<<list.size()<<endl;
         cout<<"List = ";
-        for(auto it : list){
+        for(auto &it : list){
             cout<<it << " ";
         }
         cout<<endl;
